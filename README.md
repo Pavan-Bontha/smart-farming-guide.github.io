@@ -1,5 +1,15 @@
 # Smart Farming Guide Website
 
+## ABSTRACT
+
+The Smart Farming Guide is an intelligent agricultural advisory platform that combines comprehensive cultivation knowledge with machine learning-powered decision support systems to empower farmers with data-driven farming practices. This web-based application provides detailed step-by-step cultivation guides for 22+ crops including cereals, pulses, fruits, and commercial crops, offering information on soil preparation, planting procedures, growth management, harvesting techniques, and post-harvest storage.
+
+The platform features an integrated Smart Crop Recommendation System that leverages machine learning algorithms such as Random Forest, Decision Trees, and Support Vector Machines (SVM) to analyze soil nutrient levels (Nitrogen, Phosphorus, Potassium), environmental parameters (temperature, humidity, rainfall), and pH values to recommend optimal crops for specific land conditions. Additionally, the system incorporates a Disease Detection module utilizing Convolutional Neural Networks (CNN) and image classification algorithms to identify plant diseases from uploaded images, enabling early intervention and crop protection.
+
+Built with responsive web technologies (HTML5, CSS3, JavaScript), the platform provides an accessible, user-friendly interface for farmers to make informed decisions about crop selection, cultivation practices, and disease management, ultimately promoting sustainable agriculture and improved crop yields.
+
+**Keywords:** Smart Farming, Crop Recommendation, Machine Learning, Random Forest, SVM, CNN, Disease Detection, Precision Agriculture, Sustainable Farming
+
 ## Overview
 This is a comprehensive smart farming guide website that provides detailed cultivation information for 22+ different crops. The website features an interactive interface where users can select specific crops and get step-by-step cultivation instructions.
 
